@@ -9,7 +9,7 @@
 
 The best infrastructure is invisible — no one talks about it, no one thinks about it. It just reduces friction and accelerates delivery.
 
-I lead a platform team building the AWS infrastructure behind EV charging across Europe. Self-service CI/CD, unobtrusive security, observability that catches issues before they become incidents, and Terraform foundations scaling across 250+ services. One platform team. Infrastructure that stays out of the way.
+I am part of platform team building the AWS infrastructure behind EV charging across Europe. Self-service CI/CD, unobtrusive security, observability that catches issues before they become incidents, and Terraform foundations scaling across 250+ services. One platform team. Infrastructure that stays out of the way.
 
 Currently exploring: **Agentic AI for infrastructure** — building systems that operate infrastructure the way the best SREs do.
 
